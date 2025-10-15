@@ -1,1 +1,2 @@
 # khan-project
+Learning course
